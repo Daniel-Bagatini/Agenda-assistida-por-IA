@@ -1,0 +1,24 @@
+# build
+target/
+dist/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# dados locais / segredos
+*.db
+*.db-shm
+*.db-wal
+settings.properties
+.env
+
+# Claude Code (configurações pessoais)
+.claude/settings.local.json
+
+# regras locais do hookify
+.claude/*.local.md
